@@ -6,7 +6,7 @@ image:
   # Empty -> falls back to the chart appVersion. CI packages the chart with
   # --app-version=<release tag> (matching the image tag pushed by the
   # build-armament-sync job), so the published chart pulls the matching image.
-  tag: "@sha256:e6f2be65faae27dff9c318cef69666fc70f045015a047c37d6136e2981634fcd"
+  tag: "@sha256:e18de47dade9c7f4dafead1629c9165688add328367680cf5554809f6d4af4fc"
 
 imagePullSecrets: []
 nameOverride: ""
