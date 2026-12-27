@@ -3,7 +3,7 @@ replicaCount: 1
 image:
   repository: ghcr.io/platform-mesh/provider-quickstart
   pullPolicy: IfNotPresent
-  tag: "@sha256:ab0bd145c2b1d3b769ae6d421d5a43f596dce7f3d5d0654d360ee5be2ed4b703"
+  tag: "@sha256:5ce510baee291b93683bd1463533c1065e4b7dca19c31f68a246d7bd8c94546e"
 
 imagePullSecrets: []
 nameOverride: ""
